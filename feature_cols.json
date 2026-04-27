@@ -1,0 +1,1 @@
+["gross_amount", "tds_deduction", "hour", "day_of_week", "tds_ratio", "amount_to_tds_ratio", "is_round_amount", "is_friday", "is_weekend", "is_offhour", "is_near_threshold", "amount_vs_scheme_avg", "vendor_txn_history", "same_day_count", "scheme_encoded", "vendor_encoded"]

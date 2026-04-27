@@ -1,0 +1,3 @@
+transaction_id,sanction_number,sanction_date,actual_transaction_date,scheme_name,scheme_component,vendor_id,vendor_name,vendor_pan,invoice_no,gem_reference,gross_amount,tds_deduction,net_amount,purpose,expense_type,utr_number,ddo_id,approver_id,status,location_state
+LIVE_TXN_0001,SAN/Bridge/7690/2026,2026-04-24,2026-04-24 11:14,Bridge Project,Main Bridge,VND_C006,Clean City Corp,DEFGH5678S,INV-54967,GEM/2026/100466,1467381,86965,1380416,RCC bridge construction,R,UTR9000000001,DDO_122,PAO_13,Paid,Maharashtra
+LIVE_TXN_0002,SAN/SmartC/7755/2026,2026-04-24,2026-04-24 15:19,Smart City Mission,Wi-Fi,VND_C004,TechCity Solutions,BCDEF3456Q,INV-53699,,759757,75266,684491,Public Wi-Fi hotspot installation,R,UTR9000000002,DDO_131,PAO_20,Paid,Rajasthan
